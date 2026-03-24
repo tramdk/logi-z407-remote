@@ -2,7 +2,7 @@
 
 A standalone, single-file web application that acts as a virtual remote for Logitech Z407 Bluetooth computer speakers. It uses the **Web Bluetooth API** to replicate the protocol used by the physical dial, allowing you to control your speakers directly from your browser.
 
-**🔗 Live Web App:** [https://dansleboby.github.io/z407/](https://dansleboby.github.io/z407/)
+**🔗 Live Web App:** [https://tramdk.github.io/logi-z407-remote/](https://tramdk.github.io/logi-z407-remote/)
 
 ## Features
 
@@ -18,7 +18,7 @@ A standalone, single-file web application that acts as a virtual remote for Logi
 * **Browser:** Chrome, Edge, or Opera (Desktop or Android).
     * *Note: Firefox and Safari (iOS) are not supported as they do not implement the Web Bluetooth API.*
 * **Connection:** The page must be served over **HTTPS** or run from `localhost`.
-    * You can use the [Live Web App](https://dansleboby.github.io/z407/) or save the `html` file locally.
+    * You can use the [Live Web App](https://tramdk.github.io/logi-z407-remote/) or save the `html` file locally.
 
 ## How to Use
 
